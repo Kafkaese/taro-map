@@ -24,11 +24,13 @@
     ]
   },
   "devDependencies": {
+    "@babel/core": "^7.29.19",
+    "@babel/preset-env": "^7.29.17",
+    "@babel/preset-react": "^7.29.17",
     "@testing-library/jest-dom": "^5.16.5",
     "@testing-library/react": "^14.0.0",
     "@vitejs/plugin-react": "^4.3.4",
     "babel-jest": "^30.4.1",
-    "eslint-config-react-app": "^7.0.1",
     "jest": "^30.4.2",
     "jest-environment-jsdom": "^30.4.1",
     "vite": "^6.4.5"
