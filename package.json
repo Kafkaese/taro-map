@@ -33,7 +33,7 @@
     "babel-jest": "^30.4.1",
     "jest": "^30.4.2",
     "jest-environment-jsdom": "^30.4.1",
-    "vite": "^6.4.5"
+    "vite": "^6.4.6"
   },
   "jest": {
     "setupFilesAfterEnv": [
